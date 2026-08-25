@@ -24,8 +24,9 @@ Atualmente venho aprofundando meus conhecimentos em Python, automação com N8N,
 
 <!-- Painel Status GitHub -->
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=joao-miranda2002&rank_icon=github&custom_title=Meus%20status%20GitHub&show_icons=true&include_all_commits=true&theme=radical" alt="Estatísticas GitHub">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=joao-miranda2002&layout=compact&langs_count=6&theme=radical" alt="Estatísticas de linguagens">
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=joao-miranda2002&rank_icon=github&custom_title=Meus%20status%20GitHub&show_icons=true&include_all_commits=true&theme=radical)](https://github-stats-extended.vercel.app/api?username=joao-miranda2002&rank_icon=github&custom_title=Meus%20status%20GitHub&show_icons=true&include_all_commits=true&theme=radical" alt="Estatísticas GitHub">
+  
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=joao-miranda2002&layout=compact&langs_count=6&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=joao-miranda2002&layout=compact&langs_count=6&theme=radical">
 </div>
 
 💡 Objetivo profissional
